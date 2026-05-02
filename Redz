@@ -1,0 +1,119 @@
+local redzlib = loadstring(game:HttpGet("https://raw.githubusercontent.com/minhdepzai-v/LibraryRobloc/refs/heads/main/RedzLibrary.lua"))()
+
+local Window = redzlib:MakeWindow({
+    Title = "uoɯǝɐɹoD Hub : Tổng Hợp",
+    Subtitle = "by uoɯǝɐɹoD",
+    SaveFolder = "DoraemonHub"
+})
+
+Window:AddMinimizeButton({
+    Button = { 
+        Image = "rbxassetid://76924610417991",
+        BackgroundTransparency = 0 
+    },
+    Corner = { 
+        CornerRadius = UDim.new(35, 1) 
+    },
+})
+
+-- DISCORD TAB (giữ nguyên)
+local DiscordTab = Window:MakeTab({"Discord", "cherry"})
+
+DiscordTab:AddDiscordInvite({
+    Name = "uoɯǝɐɹoD Hub",
+    Description = "Join Discord",
+    Logo = "rbxassetid://76924610417991",
+    Invite = "https://discord.gg/JKMKRKC7"
+})
+
+-- TABS GIỮ NGUYÊN
+local BloxTab = Window:MakeTab({"Blox Fruits", "cherry"})
+local NightTab = Window:MakeTab({"99 Đêm", "cherry"})
+local BlueTab = Window:MakeTab({"Blue Lock", "cherry"})
+local EmoteTab = Window:MakeTab({"Emote", "cherry"})
+
+------------------------------------------------
+-- BLOX FRUITS (GIỮ NGUYÊN TÊN + LINK)
+------------------------------------------------
+
+local function AddBtn(tab, name, url)
+    tab:AddButton({
+        Name = name,
+        Callback = function()
+            loadstring(game:HttpGet(url))()
+        end
+    })
+end
+
+AddBtn(BloxTab, "Redz Hub", "https://raw.githubusercontent.com/huy384/redzHub/main/redzHub.lua")
+AddBtn(BloxTab, "Bacon Hub", "https://raw.githubusercontent.com/vinh129150/hack/main/Bloxfruits.lua")
+AddBtn(BloxTab, "Gravity Hub", "https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/main/Main.lua")
+AddBtn(BloxTab, "Quantum Onyx", "https://raw.githubusercontent.com/flazhy/QuantumOnyx/main/QuantumOnyx.lua")
+AddBtn(BloxTab, "Omg Hub", "https://api.luarmor.net/files/v3/loaders/20f318386e3fbf069ee3fa797cfc9f34.lua")
+AddBtn(BloxTab, "Zis Banana Premium", "https://raw.githubusercontent.com/LuaCrack/Zis/main/ZisChuoiEng")
+AddBtn(BloxTab, "Min V5", "https://github.com/LuaCrack/Min/raw/main/MinVnV5")
+AddBtn(BloxTab, "Banana Premium Fake", "https://raw.githubusercontent.com/Bubu2k/Rubukaitun/main/banana")
+AddBtn(BloxTab, "Buff Luck Random", "https://raw.githubusercontent.com/Ytzeno99/bufflucky/main/LucKyRadomFruit.lua")
+AddBtn(BloxTab, "HDanh Hub", "https://raw.githubusercontent.com/hdanhvip/hdanhhub/refs/heads/main/BananaHub.lua.txt")
+
+AddBtn(BloxTab, "Teddy Hop Server", "https://raw.githubusercontent.com/Teddyseetink/Haidepzai/main/TEDDYHUB-FREEMIUM")
+AddBtn(BloxTab, "Rubu V6", "https://raw.githubusercontent.com/Teddyseetink/RUBU/refs/heads/main/RUBUV6.lua")
+AddBtn(BloxTab, "Hop Server", "https://raw.githubusercontent.com/vinh129150/hack/main/HopBoss.lua")
+AddBtn(BloxTab, "Auto Nhặt Trái + Hop", "https://raw.githubusercontent.com/Dev-NightMystic/Collect-fruits-/main/Hop%20fruit")
+AddBtn(BloxTab, "PVP", "https://raw.githubusercontent.com/hermanos-dev/hermanos-hub/refs/heads/main/Loader.lua")
+AddBtn(BloxTab, "Kamui:/Kamui1-/Kamui6", "https://raw.githubusercontent.com/WhiteX1208/Scripts/refs/heads/main/AdminKamui.luau")
+
+-- LONGHIHI + EXTRA (GIỮ NGUYÊN TÊN)
+AddBtn(BloxTab, "longhihi", "https://raw.githubusercontent.com/longhihilonghihi-hub/Devs-LongHiHiV2/refs/heads/main/MainV2.txt")
+AddBtn(BloxTab, "longhihiv4.1", "https://raw.githubusercontent.com/longhihilonghihi-hub/Devs-LongHiHiV4.1.0/refs/heads/main/MainV4.1.0")
+AddBtn(BloxTab, "longhihi auto chest", "https://raw.githubusercontent.com/longhihilonghihi-hub/Auto-Chest/refs/heads/main/MainV1.Luau")
+AddBtn(BloxTab, "longhihi tổng hợp", "https://raw.githubusercontent.com/longhihilonghihi-hub/TongHopMain/refs/heads/main/main.lua")
+AddBtn(BloxTab, "6_7 hub tổng hợp", "https://raw.githubusercontent.com/67HubDev/all/refs/heads/main/67hub.vn.lua")
+AddBtn(BloxTab, "Maru fake by longhihi", "https://raw.githubusercontent.com/longhihilonghihi-hub/MaruHubV1/refs/heads/main/MainV1.Lua")
+AddBtn(BloxTab, "Orange Hub", "https://raw.githubusercontent.com/HieuDepTrai-Z/Dev_Orange/refs/heads/main/OrangeHub.lua")
+AddBtn(BloxTab, "NaNaHub", "https://raw.githubusercontent.com/NaNacuti/nanabeo/refs/heads/main/NaNaTVHub.lua")
+AddBtn(BloxTab, "AnDepZai Hub", "https://raw.githubusercontent.com/AnDepZaiHub/AnDepZaiHubBeta/refs/heads/main/AnDepZaiHubBeta.lua")
+
+------------------------------------------------
+-- 99 ĐÊM
+------------------------------------------------
+NightTab:AddButton({
+    Name = "Elysium99nights",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/0jayz0/Elysium99nights/main/source.lua"))()
+    end
+})
+
+------------------------------------------------
+-- BLUE LOCK
+------------------------------------------------
+BlueTab:AddButton({
+    Name = "Omg Hub Blue Lock",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/UPD-Blue-Lock:-Rivals-OMG-Hub-29091"))()
+    end
+})
+
+BlueTab:AddButton({
+    Name = "Điều khiển bóng",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/r4mpage4/LuaCom/refs/heads/main/ControlBall.rivals"))()
+    end
+})
+
+BlueTab:AddButton({
+    Name = "XZuyaX-Key:SHWGay",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/XZuuyaX/XZuyaX-s-Hub/refs/heads/main/Main.Lua", true))()
+    end
+})
+
+------------------------------------------------
+-- EMOTE
+------------------------------------------------
+EmoteTab:AddButton({
+    Name = "Emote Fake Ngkhac thấy",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/7yd7/Hub/refs/heads/Branch/GUIS/Emotes.lua"))()
+    end
+})
